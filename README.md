@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Hi, I’m Ketsarin!
 
-<!--
-**ketsarin-a11y/ketsarin-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Digital Technology student at Suranaree University of Technology (SUT), Thailand.
 
-Here are some ideas to get you started:
+🌱 Interested in Software Engineering, Full-Stack Development, and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏭 Also interested in Industrial Technology, Automation, and Smart Manufacturing.
+
+✨ Always curious about new technologies and eager to learn through hands-on experience.
+
+🎯 Co-op / Internship
+
+* 💼 Interested Roles: Software Engineer, Software Developer, Web Developer, Automation Developer.
+* 📅 Period: February – September 2027 (8 months).
+* 📍 Work Arrangement: On-site only.
+* 🏭 Preferred Industries: Manufacturing, Electronics, and Industrial Technology.
+* 🌏 Location: Thailand.
+
+🌷
+
+Still learning, still growing, and always curious. 💚
