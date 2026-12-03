@@ -2,62 +2,59 @@
 
 ₊˚⊹♡ ⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆ ♡⊹˚₊
 
-### ꒰ 🌸 Hi, I’m Ketsarin! 🌷 ꒱
+#### ꒰ 🌸 Hi, I’m Ketsarin! 🌷 ꒱
 
 **Digital Technology Student (Software Development)**  
 🏫 *Suranaree University of Technology (SUT), Thailand*
 
-`Software Developer` ✦ `System & Database Designer` ✦ `Tech for Climate & Smart Industry` 🫧
+*Software Developer ✦ Industry 4.0 & Smart Factory ✦ Tech for Net Zero & Sustainability* 🫧
 
 <br>
 
-### 💌 Get in Touch
+**💌 Get in Touch**
 
 <a href="mailto:kesrin9170@gmail.com">
-  <img src="https://img.shields.io/badge/Email-kesrin9170%40gmail.com-FF2A85?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C9184A" height="36" />
+  <img src="https://img.shields.io/badge/Email-kesrin9170%40gmail.com-FF2A85?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C9184A" height="34" />
 </a>
 <br>
 <a href="https://www.linkedin.com/in/ketsarin-nopimai-2bb3b2406">
-  <img src="https://img.shields.io/badge/LinkedIn-Ketsarin%20Nopimai-3A86FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" height="36" />
+  <img src="https://img.shields.io/badge/LinkedIn-Ketsarin%20Nopimai-3A86FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" height="34" />
 </a>
 <br>
 <a href="https://ketsarin-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-00BB77?style=for-the-badge&logo=netlify&logoColor=white&labelColor=00875A" height="36" />
+  <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-00BB77?style=for-the-badge&logo=netlify&logoColor=white&labelColor=00875A" height="34" />
 </a>
 <br>
 <a href="https://github.com/ketsarin-a11y">
-  <img src="https://img.shields.io/badge/GitHub-ketsarin--a11y-7209B7?style=for-the-badge&logo=github&logoColor=white&labelColor=3A0CA3" height="36" />
+  <img src="https://img.shields.io/badge/GitHub-ketsarin--a11y-7209B7?style=for-the-badge&logo=github&logoColor=white&labelColor=3A0CA3" height="34" />
 </a>
 
 <br>
 
-‧₊˚✧ ───────────────────────── ✧˚₊‧
+‧₊˚✧ ─────────────────── ✧˚₊‧
 
 </div>
 
-### 🎀 How I Use Software to Solve Problems
+#### 🎀 How I Use Software to Drive Industry 4.0 & Sustainability
 
-| 🌷 Focus Area | ✨ What I Build & Do |
-| :--- | :--- |
-| **Software & System Builder** | Designing structured systems (**ER Diagram, UML & Use Case**), relational databases, and reliable apps across **Web, Mobile, and Desktop**, backed by **Software Testing (QA)**. |
-| **Tech for Carbon & Climate** | Applying software engineering, **Automation**, and **Data Analytics** to track carbon emissions, improve resource efficiency, and solve environmental & operational challenges in industry. |
-| **Hands-On Execution** | Turning real requirements into clean, working software through practical building, testing, and continuous improvement. |
+* 🏭 **Smart Factory & Industry 4.0:** Bringing modern software engineering into manufacturing—building connected applications, **Automation** workflows, and real-time operational tools across **Web, Mobile, and Desktop**.
+* 🌱 **Tech for Carbon & Net Zero Campaigns:** Supporting industrial sustainability initiatives by developing data-driven systems to monitor energy usage, track **Carbon Emissions ($CO_2e$)**, and turn environmental goals into measurable action.
+* 🌷 **Structured Systems & QA:** Designing scalable architectures (**ER Diagram, UML & Use Case**), relational databases, and reliable code backed by disciplined **Software Testing (QA)**.
 
-<br>
+---
 
-### 🧸 Co-op / Internship Opportunity (2027)
+#### 🧸 Co-op / Internship Opportunity (2027)
 
-> 🌸 **Looking for an 8-Month Co-op Placement**  
-> 🗓️ **Period:** February 1 – September 17, 2027 *(8 months)*  
-> 📍 **Arrangement:** On-site only *(Thailand)*  
-> 💼 **Roles:** Software Developer • Software Engineer • Full-Stack Developer • Web Developer • Automation Developer  
-> 🏭 **Industries:** Manufacturing • Electronics • Industrial Technology • Green / Sustainable Tech
+* 🌸 **Duration:** February 1 – September 17, 2027 *(8 months)*
+* 📍 **Location:** On-site only *(Thailand)*
+* 💼 **Target Roles:** Software Developer, Software Engineer, Full-Stack Developer, Web Developer, Automation Developer
+* 🏭 **Focus Industries:** Smart Manufacturing (Industry 4.0), Electronics, Industrial Technology, Green / Sustainable Tech
 
-<br>
+---
 
-### 🧁 Tech Stack
+#### 🧁 Tech Stack
 
-#### ✿ System & Architecture
+**✿ System & Architecture**
 <p>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/ER%20Diagram%20(ERD)-7B2CBF?style=flat&logo=databricks&logoColor=white" />
@@ -66,7 +63,7 @@
   <img src="https://img.shields.io/badge/REST%20API-0096C7?style=flat&logo=fastapi&logoColor=white" />
 </p>
 
-#### ✿ Languages
+**✿ Languages**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
@@ -84,7 +81,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
 </p>
 
-#### ✿ Web, Mobile & Backend
+**✿ Web, Mobile & Backend**
 <p>
   <img src="https://img.shields.io/badge/React-0088CC?style=flat&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-111827?style=flat&logo=nextdotjs&logoColor=white" />
@@ -98,7 +95,7 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
 </p>
 
-#### ✿ Databases & Cloud
+**✿ Databases & Cloud**
 <p>
   <img src="https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white" />
@@ -107,14 +104,14 @@
   <img src="https://img.shields.io/badge/Cloud%20Firestore-D97706?style=flat&logo=firebase&logoColor=white" />
 </p>
 
-#### ✿ Software Testing & QA
+**✿ Software Testing & QA**
 <p>
   <img src="https://img.shields.io/badge/Cypress-047857?style=flat&logo=cypress&logoColor=white" />
   <img src="https://img.shields.io/badge/ACTS%20Combinatorial%20Testing-1D4ED8?style=flat&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Test%20Case%20Design-BE123C?style=flat&logo=testinglibrary&logoColor=white" />
 </p>
 
-#### ✿ IDEs & Tools
+**✿ IDEs & Tools**
 <p>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white" />
@@ -134,9 +131,9 @@
 
 <div align="center">
 
-‧₊˚✧ ───────────────────────── ✧˚₊‧
+‧₊˚✧ ─────────────────── ✧˚₊‧
 
-*“Building software that solves real-world problems—for both industry and the planet.”* 🌸  
+*“Empowering Industry 4.0 with clean software—driving efficiency for factories and sustainability for the planet.”* 🌸  
 ₊˚⊹♡ ⋆ ˚｡⋆୨୧˚　♡　˚୨୧⋆｡˚ ⋆ ♡⊹˚₊
 
 </div>
