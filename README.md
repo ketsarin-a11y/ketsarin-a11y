@@ -1,13 +1,13 @@
 <div align="center">
 
-⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆
+₊˚⊹♡ ⋆ ˚｡⋆୨୧˚　˚୨୧⋆｡˚ ⋆ ♡⊹˚₊
 
-### 🌸 Hi, I’m Ketsarin! 🌷
+### ꒰ 🌸 Hi, I’m Ketsarin! 🌷 ꒱
 
 **Digital Technology Student (Software Development)**  
-Suranaree University of Technology (SUT), Thailand 🎓
+🏫 *Suranaree University of Technology (SUT), Thailand*
 
-*Software Developer ✦ System & Database Designer ✦ Tech for Climate & Smart Industry* 🫧
+`Software Developer` ✦ `System & Database Designer` ✦ `Tech for Climate & Smart Industry` 🫧
 
 <br>
 
@@ -29,26 +29,31 @@ Suranaree University of Technology (SUT), Thailand 🎓
   <img src="https://img.shields.io/badge/GitHub-ketsarin--a11y-7209B7?style=for-the-badge&logo=github&logoColor=white&labelColor=3A0CA3" height="36" />
 </a>
 
-</div>
+<br>
 
----
+‧₊˚✧ ───────────────────────── ✧˚₊‧
+
+</div>
 
 ### 🎀 How I Use Software to Solve Problems
 
-* 🌷 **Software & System Builder:** Designing structured systems (**ER Diagram, UML & Use Case**), relational databases, and reliable applications across **Web, Mobile, and Desktop**, backed by **Software Testing (QA)**.
-* 🌱 **Software for Carbon & Climate Action:** Applying software engineering, **Automation**, and **Data Analytics** to track carbon emissions, improve resource efficiency, and solve real environmental & operational challenges in industrial settings.
-* ✨ **Hands-On Execution:** Turning real requirements into clean, working software through practical building, testing, and continuous improvement.
+| 🌷 Focus Area | ✨ What I Build & Do |
+| :--- | :--- |
+| **Software & System Builder** | Designing structured systems (**ER Diagram, UML & Use Case**), relational databases, and reliable apps across **Web, Mobile, and Desktop**, backed by **Software Testing (QA)**. |
+| **Tech for Carbon & Climate** | Applying software engineering, **Automation**, and **Data Analytics** to track carbon emissions, improve resource efficiency, and solve environmental & operational challenges in industry. |
+| **Hands-On Execution** | Turning real requirements into clean, working software through practical building, testing, and continuous improvement. |
 
----
+<br>
 
 ### 🧸 Co-op / Internship Opportunity (2027)
 
-* 🌸 **Roles:** Software Developer, Software Engineer, Full-Stack Developer, Web Developer, Automation Developer
-* 🗓️ **Period:** February 1 – September 17, 2027 *(8 months)*
-* 🏭 **Industries:** Manufacturing, Electronics, Industrial Technology, Green / Sustainable Tech
-* 📍 **Arrangement:** On-site only *(Thailand)*
+> 🌸 **Looking for an 8-Month Co-op Placement**  
+> 🗓️ **Period:** February 1 – September 17, 2027 *(8 months)*  
+> 📍 **Arrangement:** On-site only *(Thailand)*  
+> 💼 **Roles:** Software Developer • Software Engineer • Full-Stack Developer • Web Developer • Automation Developer  
+> 🏭 **Industries:** Manufacturing • Electronics • Industrial Technology • Green / Sustainable Tech
 
----
+<br>
 
 ### 🧁 Tech Stack
 
@@ -125,11 +130,13 @@ Suranaree University of Technology (SUT), Thailand 🎓
   <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=flat&logo=phpmyadmin&logoColor=white" />
 </p>
 
----
+<br>
 
 <div align="center">
 
+‧₊˚✧ ───────────────────────── ✧˚₊‧
+
 *“Building software that solves real-world problems—for both industry and the planet.”* 🌸  
-⋆ ˚｡⋆୨୧˚　♡　˚୨୧⋆｡˚ ⋆
+₊˚⊹♡ ⋆ ˚｡⋆୨୧˚　♡　˚୨୧⋆｡˚ ⋆ ♡⊹˚₊
 
 </div>
